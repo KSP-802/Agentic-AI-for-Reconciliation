@@ -1,0 +1,6 @@
+version: 2
+models:
+  - name: labs_sdtm_like
+    tests:
+      - not_null:
+          column_name: usubjid

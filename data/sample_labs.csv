@@ -1,0 +1,6 @@
+subject_id,visit_dt,analyte,value,unit,site_id
+001,2025-01-01,ALT,35,U/L,101
+001,2025-01-02,ALT,,U/L,101
+002,2025-01-01,AST,40,U/L,102
+003,2025-01-01,ALT,50,U/L,103
+003,2025-01-02,AST,,U/L,103

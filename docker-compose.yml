@@ -1,0 +1,21 @@
+version: '3.9'
+
+services:
+  api:
+    build: ./docker/api
+    container_name: agentic_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../app:/app
+      - ../data:/data
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  ui:
+    build: ./docker/ui
+    container_name: agentic_ui
+    ports:
+      - "8501:8501"
+    volumes:
+      - ../ui:/ui
+    command: streamlit run /ui/streamlit_app.py --server.port=8501 --server.address=0.0.0.0

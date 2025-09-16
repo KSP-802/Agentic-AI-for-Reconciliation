@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langgraph
+duckdb
+sqlalchemy
+pandas
+matplotlib
+plotly
+great-expectations
+dbt-duckdb
+streamlit
